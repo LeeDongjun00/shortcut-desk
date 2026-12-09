@@ -1,0 +1,5 @@
+/data/
+/startup-backup/
+__pycache__/
+*.py[cod]
+*.lnk
